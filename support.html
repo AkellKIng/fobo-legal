@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FOBO Fitness support: contact email, account deletion, subscriptions, referrals, and privacy questions.">
+  <title>Support · FOBO Fitness</title>
+  <style>
+:root {
+  --bg: #F5F1E8;
+  --surface: #FFFFFF;
+  --ink: #111611;
+  --muted: #566159;
+  --secondary: #303A32;
+  --line: #A9B5AB;
+  --green: #124D2B;
+  --green-deep: #001D00;
+  --green-hover: #0B3B20;
+  --fill: #14552F;
+  --raised: #E8EEE8;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--bg);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+a { color: var(--green); }
+a:hover { color: var(--green-hover); }
+.skip {
+  position: absolute; left: -999px; top: 0;
+}
+.skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 10; }
+header.site {
+  background: var(--green-deep);
+  color: #F1F0E9;
+  padding: 16px 20px;
+}
+header.site .wrap, footer.site .wrap, main.wrap { max-width: 760px; margin: 0 auto; }
+.brand {
+  display: flex; align-items: baseline; gap: 10px; text-decoration: none; color: #F1F0E9;
+  font-weight: 750; letter-spacing: .02em;
+}
+.brand span { font-weight: 500; color: #9FC7AD; font-size: .92rem; }
+nav.links { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px 16px; }
+nav.links a { color: #F1F0E9; text-decoration: none; font-size: .95rem; border-bottom: 1px solid transparent; }
+nav.links a:hover, nav.links a[aria-current="page"] { border-bottom-color: #9FC7AD; color: #fff; }
+main.wrap { padding: 28px 20px 64px; }
+h1, h2, h3 {
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  line-height: 1.25; color: var(--green-deep);
+}
+h1 { font-size: 2rem; margin: 0 0 8px; }
+h2 { font-size: 1.35rem; margin: 2rem 0 .7rem; }
+h3 { font-size: 1.12rem; margin: 1.5rem 0 .5rem; }
+.lede { color: var(--secondary); margin: 0 0 1.25rem; }
+.meta {
+  color: var(--muted); font-size: .92rem; margin: 0 0 1.6rem;
+  padding-bottom: 1rem; border-bottom: 1px solid var(--line);
+}
+.meta p { margin: .15rem 0; }
+.doc, .prose p { margin: 0 0 1rem; }
+.doc ul, .prose ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+.doc li, .prose li { margin: 0 0 .4rem; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 18px 18px 8px;
+  margin: 0 0 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+.card p:last-child, .card ul:last-child { margin-bottom: 1rem; }
+.contact {
+  display: inline-block;
+  background: var(--green);
+  color: #fff !important;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 999px;
+  font-weight: 650;
+  min-height: 44px;
+  line-height: 20px;
+}
+.contact:hover { background: var(--green-hover); }
+details {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 4px 16px;
+  margin: 0 0 10px;
+}
+details summary {
+  cursor: pointer;
+  font-weight: 650;
+  padding: 12px 0;
+  min-height: 44px;
+  color: var(--green-deep);
+}
+details[open] summary { border-bottom: 1px solid var(--raised); margin-bottom: 8px; }
+.home-links { display: grid; gap: 12px; margin: 24px 0; }
+.home-links a {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px 18px;
+  text-decoration: none;
+  color: var(--ink);
+  min-height: 44px;
+}
+.home-links a strong { display: block; color: var(--green); font-size: 1.05rem; margin-bottom: 4px; }
+footer.site {
+  border-top: 1px solid var(--line);
+  padding: 24px 20px 36px;
+  color: var(--muted);
+  font-size: .9rem;
+  background: #EFEBE1;
+}
+footer.site a { color: var(--green); }
+.note { font-size: .92rem; color: var(--muted); }
+@media (max-width: 520px) {
+  h1 { font-size: 1.7rem; }
+  body { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html">FOBO Fitness <span>by FOBO LLC</span></a>
+      <nav class="links" aria-label="Site"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="support.html" aria-current="page">Support</a></nav>
+    </div>
+  </header>
+  <main class="wrap" id="content">
+    <h1>Support</h1>
+    
+    
+<p class="lede">Questions about your FOBO Fitness account, billing, or privacy can be sent to us by email. This page also answers the most common questions.</p>
+<div class="card">
+  <h2 id="contact">Contact</h2>
+  <p>Email <a href="mailto:fear.of.being.ordinary@gmail.com">fear.of.being.ordinary@gmail.com</a>. Please include the email on your FOBO account and a short description of what you need. Do not send passwords, full card numbers, or Apple ID passwords.</p>
+  <p><a class="contact" href="mailto:fear.of.being.ordinary@gmail.com">Email support</a></p>
+  <p class="note">We read every message and aim to reply within a few business days. Response times can vary with volume and the kind of request, and we cannot promise a specific reply time. If your question is about an Apple or Stripe charge, it can help to include the date and the last four digits of a card or the App Store order ID, not the full number.</p>
+</div>
+
+<h2 id="faq">Frequently asked questions</h2>
+
+<details open>
+  <summary>How do I request deletion of my account?</summary>
+  <p>In the FOBO Fitness app, open <strong>Settings</strong> and use the in-app <strong>request account deletion</strong> control. That files a request with FOBO. Deletion is not always instant: some records may be kept for a limited time where the law or payment rules require it (for example, subscription or refund records). Cancel any active subscription separately, because deleting a FOBO account does not automatically cancel Apple or Stripe billing.</p>
+  <p>You can also email <a href="mailto:fear.of.being.ordinary@gmail.com">fear.of.being.ordinary@gmail.com</a> from the address on the account if you cannot use the in-app request. We will confirm when the request has been received and when processing is complete.</p>
+</details>
+
+<details>
+  <summary>How do subscriptions work, and how do I cancel?</summary>
+  <p>Premium is <strong>US $17 per month</strong>. How you pay depends on your App Store storefront, as described in the Subscription Terms in the app.</p>
+  <p><strong>United States storefront (Stripe Checkout).</strong> New eligible subscribers may receive a 3-day free trial after providing a payment method. Unless you cancel before the trial ends, the first paid month is charged at the end of the trial, and the subscription renews monthly until you cancel. Cancel through the Stripe customer portal linked from FOBO billing, without waiting on support. Cancellation during the trial keeps access through the trial end and should prevent the first charge if the cancellation is processed in time. After a payment, access continues through the end of the period already paid.</p>
+  <p><strong>Other App Store storefronts (Apple In-App Purchase).</strong> Apple bills your Apple ID. The price, length, and any 3-day introductory offer appear on Apple’s purchase sheet. The subscription renews automatically unless you turn off auto-renew at least 24 hours before the end of the current period. Manage or cancel in your device settings: <strong>Settings → Apple ID → Subscriptions</strong>. FOBO cannot cancel an Apple-billed subscription for you. Apple’s App Store terms also apply.</p>
+  <p>Premium turns on only after FOBO’s server records a valid entitlement. A checkout animation or browser redirect alone does not grant access. Refunds are handled as required by law and by Stripe or Apple rules; there is no promise of an automatic discretionary refund. See the <a href="terms.html">Terms of Service</a> and the Subscription Terms in the app.</p>
+</details>
+
+<details>
+  <summary>How do referrals and payouts work?</summary>
+  <p>An eligible paid subscriber may receive a personal referral code. A new customer can apply someone else’s code <strong>before the first payment</strong> for <strong>50% off the first paid month</strong> (US $8.50 before tax, where that offer is available, primarily on the Stripe path). A code submitted after that first payment does not create a later discount or a retroactive refund.</p>
+  <p>Eligible promoters earn <strong>US $5</strong> for each successfully paid qualifying month of a directly referred subscriber, including a discounted paid month, whether that subscriber pays through Stripe or Apple once the payment is verified. There is no commission on a free trial, a failed or refunded charge, a chargeback, or unpaid access. Apple does not pay promoters; FOBO pays commissions through Stripe Connect only, and only when payouts for the program are enabled.</p>
+  <p>When payouts are enabled, a promoter with a verified Stripe Connect Express account and at least <strong>US $20</strong> eligible gross balance can receive a payout of the <strong>entire eligible balance</strong>, minus a verified pass-through processing fee. Balances below $20 carry forward. Live payouts occur only when FOBO has turned the program’s payouts on; until then, earnings may be tracked but not transferred. Full rules are in the Referral Program Terms in the app. No income or referral volume is guaranteed.</p>
+</details>
+
+<details>
+  <summary>Are Snap Lab or nutrition results medical advice?</summary>
+  <p>No. Snap Lab photo estimates, barcode lookups, calorie and macro figures, and suggestions from the in-app assistant are <strong>estimates only</strong>. They are not medical advice, diagnosis, or a substitute for care from a qualified professional. Food photos can be wrong, incomplete, or unmatched. If you have a medical condition, allergy, or dietary need, rely on a clinician or registered dietitian, not the app. The Health and Nutrition Disclaimer is available in the app’s Legal and Privacy section.</p>
+</details>
+
+<details>
+  <summary>How is my data used, and where is the Privacy Policy?</summary>
+  <p>The full <a href="privacy.html">Privacy Policy</a> (version 2026-11-29) explains what FOBO collects, how it is used, who processes it on our behalf, and how to request access, correction, or deletion. FOBO does not sell personal information and does not use it for third-party advertising tracking. You can also review and accept legal documents in the app under Settings → Legal and Privacy.</p>
+</details>
+
+<details>
+  <summary>I have a billing problem or I was charged twice.</summary>
+  <p>Email us at <a href="mailto:fear.of.being.ordinary@gmail.com">fear.of.being.ordinary@gmail.com</a> with the account email, the approximate date, and whether you paid with Apple or Stripe. For Apple charges, Apple Support and your Apple ID purchase history are often the fastest path to a receipt or refund decision. For Stripe, include the date and last four digits of the card if you have them, never the full number.</p>
+</details>
+
+<p class="note">This support page is for FOBO Fitness users. It is not legal advice. If this page and the legal documents disagree, the legal documents control.</p>
+
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>© 2026 FOBO LLC, Oklahoma, United States. These documents are version <strong>2026-11-29</strong>, effective November 29, 2026.</p>
+      <p>Contact: <a href="mailto:fear.of.being.ordinary@gmail.com">fear.of.being.ordinary@gmail.com</a></p>
+      <p class="note">This site does not publish a mailing address. These pages are prepared for a public host that FOBO will choose; they are not an official live website until that host is announced.</p>
+    </div>
+  </footer>
+</body>
+</html>
